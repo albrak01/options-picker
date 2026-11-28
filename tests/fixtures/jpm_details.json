@@ -1,0 +1,10 @@
+{
+ "status": "OK",
+ "results": {
+  "ticker": "JPM",
+  "name": "JPMorgan Chase & Co.",
+  "type": "CS",
+  "sic_code": "6021",
+  "sic_description": "NATIONAL COMMERCIAL BANKS"
+ }
+}

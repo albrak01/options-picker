@@ -1,0 +1,10 @@
+{
+ "status": "OK",
+ "results": {
+  "ticker": "BRK.B",
+  "name": "Berkshire Hathaway Inc. Class B",
+  "type": "CS",
+  "sic_code": "6331",
+  "sic_description": "FIRE, MARINE & CASUALTY INSURANCE"
+ }
+}

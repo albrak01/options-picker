@@ -1,0 +1,11 @@
+{
+ "status": "OK",
+ "results": {
+  "ticker": "NVDA",
+  "name": "NVIDIA Corp",
+  "type": "CS",
+  "sic_code": "3674",
+  "sic_description": "SEMICONDUCTORS & RELATED DEVICES",
+  "description": "designs GPUs and AI computing platforms"
+ }
+}

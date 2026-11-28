@@ -1,0 +1,30 @@
+{
+ "status": "OK",
+ "results": [
+  {
+   "ticker": "NVDA",
+   "market_cap": 3524979060000.0,
+   "enterprise_value": 3535902060000.0
+  },
+  {
+   "ticker": "GOOG",
+   "market_cap": 3331919880000.0
+  },
+  {
+   "ticker": "BRK.B",
+   "market_cap": 1215300000000.0
+  },
+  {
+   "ticker": "JPM",
+   "market_cap": 850400000000.0
+  },
+  {
+   "ticker": "MAR",
+   "market_cap": 106600000000.0
+  },
+  {
+   "ticker": "SMALLCO",
+   "market_cap": 5000000000.0
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "market": "closed",
+ "earlyHours": false,
+ "afterHours": true,
+ "serverTime": "2026-10-29T18:21:04-04:00",
+ "exchanges": {
+  "nasdaq": "extended-hours",
+  "nyse": "extended-hours",
+  "otc": "closed"
+ }
+}

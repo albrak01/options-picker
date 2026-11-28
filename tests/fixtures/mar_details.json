@@ -1,0 +1,10 @@
+{
+ "status": "OK",
+ "results": {
+  "ticker": "MAR",
+  "name": "Marriott International",
+  "type": "CS",
+  "sic_code": "7011",
+  "sic_description": "HOTELS & MOTELS"
+ }
+}

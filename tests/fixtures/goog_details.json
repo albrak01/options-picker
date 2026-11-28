@@ -1,0 +1,10 @@
+{
+ "status": "OK",
+ "results": {
+  "ticker": "GOOG",
+  "name": "Alphabet Inc. Class C",
+  "type": "CS",
+  "sic_code": "7370",
+  "sic_description": "SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC."
+ }
+}
